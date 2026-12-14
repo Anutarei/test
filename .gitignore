@@ -1,0 +1,6 @@
+# KT5 runtime
+mongo-kt5-data/
+mongo-kt5-logs/
+logs/
+*.log
+*.rdb
